@@ -1,0 +1,60 @@
+[
+  {
+    "diagnosis": "Diabetes Mellitus",
+    "phrases": [
+      "polyuria",
+      "polydipsia",
+      "elevated blood glucose",
+      "high HbA1c",
+      "hyperglycemia",
+      "frequent urination"
+    ]
+  },
+  {
+    "diagnosis": "Anemia",
+    "phrases": [
+      "low hemoglobin",
+      "fatigue",
+      "pallor",
+      "low hematocrit",
+      "microcytic",
+      "low MCV"
+    ]
+  },
+  {
+    "diagnosis": "Acute Kidney Injury",
+    "phrases": [
+      "elevated creatinine",
+      "reduced urine output",
+      "high urea",
+      "azotemia"
+    ]
+  },
+  {
+    "diagnosis": "Sepsis",
+    "phrases": [
+      "fever",
+      "hypotension",
+      "tachycardia",
+      "elevated lactate",
+      "signs of infection"
+    ]
+  },
+  {
+    "diagnosis": "Myocardial Infarction",
+    "phrases": [
+      "chest pain",
+      "troponin rise",
+      "ECG changes",
+      "shortness of breath"
+    ]
+  },
+  {
+    "diagnosis": "Vitamin D Deficiency",
+    "phrases": [
+      "low vitamin d",
+      "bone pain",
+      "low bone density"
+    ]
+  }
+]

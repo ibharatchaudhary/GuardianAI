@@ -1,0 +1,3 @@
+Patient_Name,Age,Sex,Test_Name,Result,Reference_Interval,Flag
+SYN1,60,M,Fasting Blood Sugar,500,74 - 106,H
+SYN2,35,F,Hemoglobin,6,13.0 - 16.5,L

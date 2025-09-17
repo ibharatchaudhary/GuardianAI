@@ -1,0 +1,84 @@
+Patient_Name,Age,Sex,Sample_Collection_Date,Test_Panel,Test_Name,Result,Flag,Unit,Reference_Interval
+Lyubochka Svetka,41,Male,2023-02-20,Complete Blood Count,Hemoglobin,14.5,Normal,g/dL,13.0-16.5
+Lyubochka Svetka,41,Male,2023-02-20,Complete Blood Count,RBC Count,4.79,Normal,million/cmm,4.5-5.5
+Lyubochka Svetka,41,Male,2023-02-20,Complete Blood Count,Hematocrit,43.3,Normal,%,40-49
+Lyubochka Svetka,41,Male,2023-02-20,Complete Blood Count,MCV,90.3,Normal,fL,83-101
+Lyubochka Svetka,41,Male,2023-02-20,Complete Blood Count,MCH,30.2,Normal,pg,27.1-32.5
+Lyubochka Svetka,41,Male,2023-02-20,Complete Blood Count,MCHC,33.4,Normal,g/dL,32.5-36.7
+Lyubochka Svetka,41,Male,2023-02-20,Complete Blood Count,RDW CV,13.60,Normal,%,11.6-14
+Lyubochka Svetka,41,Male,2023-02-20,Complete Blood Count,WBC Count,10570,High,/cmm,4000-10000
+Lyubochka Svetka,41,Male,2023-02-20,Complete Blood Count,Neutrophils,73,Normal,%,40-80
+Lyubochka Svetka,41,Male,2023-02-20,Complete Blood Count,Neutrophils (Absolute),7716,High,/cmm,2000-6700
+Lyubochka Svetka,41,Male,2023-02-20,Complete Blood Count,Lymphocytes,19,Low,%,20-40
+Lyubochka Svetka,41,Male,2023-02-20,Complete Blood Count,Lymphocytes (Absolute),2008,Normal,/cmm,1100-3300
+Lyubochka Svetka,41,Male,2023-02-20,Complete Blood Count,Eosinophils,2,Normal,%,1-6
+Lyubochka Svetka,41,Male,2023-02-20,Complete Blood Count,Eosinophils (Absolute),211,Normal,/cmm,00-400
+Lyubochka Svetka,41,Male,2023-02-20,Complete Blood Count,Monocytes,6,Normal,%,2-10
+Lyubochka Svetka,41,Male,2023-02-20,Complete Blood Count,Monocytes (Absolute),634,Normal,/cmm,200-700
+Lyubochka Svetka,41,Male,2023-02-20,Complete Blood Count,Basophils,0,Normal,%,0-2
+Lyubochka Svetka,41,Male,2023-02-20,Complete Blood Count,Basophils (Absolute),0,Normal,/cmm,0-100
+Lyubochka Svetka,41,Male,2023-02-20,Complete Blood Count,Platelet Count,150000,Normal,/cmm,150000-410000
+Lyubochka Svetka,41,Male,2023-02-20,Complete Blood Count,MPV,14.00,High,fL,7.5-10.3
+Lyubochka Svetka,41,Male,2023-02-20,Complete Blood Count,ESR,7,Normal,mm/1hr,0-14
+Lyubochka Svetka,41,Male,2023-02-20,Blood Group,ABO Type,A,N/A,,
+Lyubochka Svetka,41,Male,2023-02-20,Blood Group,Rh (D) Type,Positive,N/A,,
+Lyubochka Svetka,41,Male,2023-02-20,Lipid Profile,Cholesterol,189.0,Normal,mg/dL,Desirable: <200
+Lyubochka Svetka,41,Male,2023-02-20,Lipid Profile,Triglyceride,168.0,High,mg/dL,Normal: <150
+Lyubochka Svetka,41,Male,2023-02-20,Lipid Profile,HDL Cholesterol,60.0,Normal,mg/dL,Low: <40.0 High: >60.0
+Lyubochka Svetka,41,Male,2023-02-20,Lipid Profile,Direct LDL,100.39,High,mg/dL,Optimal: <100
+Lyubochka Svetka,41,Male,2023-02-20,Lipid Profile,VLDL,33.60,Normal,mg/dL,15-35
+Lyubochka Svetka,41,Male,2023-02-20,Lipid Profile,CHOL/HDL Ratio,3.1,Normal,,Up to 5.0
+Lyubochka Svetka,41,Male,2023-02-20,Lipid Profile,LDL/HDL Ratio,1.7,Normal,,Up to 3.5
+Lyubochka Svetka,41,Male,2023-02-20,Biochemistry,Fasting Blood Sugar,141.0,High,mg/dL,74-106
+Lyubochka Svetka,41,Male,2023-02-20,Glycosylated Hemoglobin,HbA1c,7.10,High,%,Diabetes: >6.5%
+Lyubochka Svetka,41,Male,2023-02-20,Glycosylated Hemoglobin,Mean Blood Glucose,157.07,Normal,mg/dL,
+Lyubochka Svetka,41,Male,2023-02-20,Thyroid Function Test,T3 - Triiodothyronine,1.01,Normal,ng/mL,0.58-1.59
+Lyubochka Svetka,41,Male,2023-02-20,Thyroid Function Test,T4 - Thyroxine,7.84,Normal,mg/mL,4.87-11.72
+Lyubochka Svetka,41,Male,2023-02-20,Thyroid Function Test,TSH - Thyroid Stimulating Hormone,0.8199,Normal,microIU/mL,0.35-4.94
+Lyubochka Svetka,41,Male,2023-02-20,Biochemistry,Microalbumin (per urine volume),10.50,Normal,mg/L,< 16.7
+Lyubochka Svetka,41,Male,2023-02-20,Protein,Total Protein,7.00,Normal,g/dL,6.3-8.2
+Lyubochka Svetka,41,Male,2023-02-20,Protein,Albumin,4.20,Normal,g/dL,3.5-5.0
+Lyubochka Svetka,41,Male,2023-02-20,Protein,Globulin,2.80,Normal,g/dL,2.3-3.5
+Lyubochka Svetka,41,Male,2023-02-20,Protein,A/G Ratio,1.50,Normal,,1.3-1.7
+Lyubochka Svetka,41,Male,2023-02-20,Bilirubin,Total Bilirubin,0.70,Normal,mg/dL,0.2-1.3
+Lyubochka Svetka,41,Male,2023-02-20,Bilirubin,Conjugated Bilirubin,0.30,Normal,mg/dL,0.0-0.3
+Lyubochka Svetka,41,Male,2023-02-20,Bilirubin,Unconjugated Bilirubin,0.20,Normal,mg/dL,0.0-1.1
+Lyubochka Svetka,41,Male,2023-02-20,Bilirubin,Delta Bilirubin,0.20,Normal,mg/dL,0.0-0.2
+Lyubochka Svetka,41,Male,2023-02-20,Iron Studies,Iron,103.00,Normal,micro g/dL,49-181
+Lyubochka Svetka,41,Male,2023-02-20,Iron Studies,Total Iron Binding Capacity (TIBC),352.00,Normal,micro g/dL,261-462
+Lyubochka Svetka,41,Male,2023-02-20,Iron Studies,Transferrin Saturation,29.26,Normal,%,20-50
+Lyubochka Svetka,41,Male,2023-02-20,Immunoassay,Homocysteine,23.86,High,micromol/L,6.0-14.8
+Lyubochka Svetka,41,Male,2023-02-20,Biochemistry,Creatinine,0.83,Normal,mg/dL,0.66-1.25
+Lyubochka Svetka,41,Male,2023-02-20,Biochemistry,Urea,18.0,Low,mg/dL,19.3-43.0
+Lyubochka Svetka,41,Male,2023-02-20,Biochemistry,Blood Urea Nitrogen,8.41,Low,mg/dL,9.0-20.0
+Lyubochka Svetka,41,Male,2023-02-20,Biochemistry,Uric Acid,4.90,Normal,mg/dL,3.5-8.5
+Lyubochka Svetka,41,Male,2023-02-20,Biochemistry,Calcium,9.10,Normal,mg/dL,8.4-10.2
+Lyubochka Svetka,41,Male,2023-02-20,Biochemistry,SGPT,48.0,Normal,U/L,0-50
+Lyubochka Svetka,41,Male,2023-02-20,Biochemistry,SGOT,27.0,Normal,U/L,17-59
+Lyubochka Svetka,41,Male,2023-02-20,Electrolytes,Sodium (Na+),143.00,Normal,mmol/L,136-145
+Lyubochka Svetka,41,Male,2023-02-20,Electrolytes,Potassium (K+),4.90,Normal,mmol/L,3.5-5.1
+Lyubochka Svetka,41,Male,2023-02-20,Electrolytes,Chloride (Cl-),105.0,Normal,mmol/L,98-107
+Lyubochka Svetka,41,Male,2023-02-20,Immunoassay,25(OH) Vitamin D,8.98,Low,ng/mL,Deficiency: <10
+Lyubochka Svetka,41,Male,2023-02-20,Immunoassay,Vitamin B12,< 148,Low,pg/mL,187-833
+Lyubochka Svetka,41,Male,2023-02-20,Immunoassay,PSA-Prostate Specific Antigen,0.573,Normal,ng/mL,0-4
+Lyubochka Svetka,41,Male,2023-02-20,Immunoassay,IgE,492.30,High,IU/mL,0-87
+Lyubochka Svetka,41,Male,2023-02-20,Infectious Disease Screen,HIV I & II Ab/Ag with P24 Ag,0.070,Normal,S/Co,Non Reactive: <1.0
+Lyubochka Svetka,41,Male,2023-02-20,Infectious Disease Screen,HBsAg,0.290,Normal,S/Co,Non Reactive: <1.0
+Lyubochka Svetka,41,Male,2023-02-20,HB Electrophoresis,Hb A,84.4,Low,%,96.8-97.8
+Lyubochka Svetka,41,Male,2023-02-20,HB Electrophoresis,Hb A2,2.8,Normal,%,2.2-3.2
+Lyubochka Svetka,41,Male,2023-02-20,HB Electrophoresis,P2 Peak,5.5,N/A,%,
+Lyubochka Svetka,41,Male,2023-02-20,HB Electrophoresis,P3 Peak,5.2,N/A,%,
+Lyubochka Svetka,41,Male,2023-02-20,HB Electrophoresis,Foetal Hb,0.3,Normal,%,0.0-1.0
+Lyubochka Svetka,41,Male,2023-02-20,Urine Analysis,Colour,Pale Yellow,Normal,,Pale Yellow
+Lyubochka Svetka,41,Male,2023-02-20,Urine Analysis,Clarity,Clear,Normal,,Clear
+Lyubochka Svetka,41,Male,2023-02-20,Urine Analysis,pH,6.0,Normal,,4.6-8.0
+Lyubochka Svetka,41,Male,2023-02-20,Urine Analysis,Specific Gravity,1.030,Normal,,1.005-1.030
+Lyubochka Svetka,41,Male,2023-02-20,Urine Analysis,Urine Glucose,Present (+),Abnormal,,Absent
+Lyubochka Svetka,41,Male,2023-02-20,Urine Analysis,Urine Protein,Absent,Normal,,Absent
+Lyubochka Svetka,41,Male,2023-02-20,Urine Analysis,Bilirubin,Absent,Normal,,Absent
+Lyubochka Svetka,41,Male,2023-02-20,Urine Analysis,Urobilinogen,Absent,Normal,,Absent
+Lyubochka Svetka,41,Male,2023-02-20,Urine Analysis,Urine Ketone,Absent,Normal,,Absent
+Lyubochka Svetka,41,Male,2023-02-20,Urine Analysis,Nitrite,Absent,Normal,,Absent
+Lyubochka Svetka,41,Male,2023-02-20,Urine Analysis,Pus Cells,1-2,Abnormal,,Absent
+Lyubochka Svetka,41,Male,2023-02-20,Urine Analysis,Red Cells,Nil,Normal,/hpf,0-2
+Lyubochka Svetka,41,Male,2023-02-20,Urine Analysis,Epithelial Cells,1-2,N/A,/hpf,
